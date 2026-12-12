@@ -857,13 +857,13 @@ namespace NeuroFront.AI.States
 
 **1. Full battlefield overview** - blue player base (bottom-left) vs red AI base (top-right),
 procedural 64x64 terrain with forests, water, rock and gold nodes:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6740d49c-13d5-4871-9199-bd929b6ae072" />
 
-![NeuroFront RTS - battlefield overview](Images/EX10_rts_overview.png)
 
 **2. Gameplay with HUD** - resources (Gold / Wood / Food / Population), NeuroFront HUD,
 units around the TownHall, minimap and the action bar (BUILD / TRAIN / OVERCLOCK / RAID):
 
-![NeuroFront RTS - gameplay HUD](Images/EX10_rts_gameplay.png)
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/8252b0b9-8bcb-43bb-afa1-e0787bbba70a" />
 
 **3. AI decision log** (`ai_decisions.log`) - every state change and utility decision is recorded:
 
